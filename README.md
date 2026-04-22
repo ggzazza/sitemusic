@@ -8,7 +8,7 @@
 - Надежность
 - Удобство
 ## Установка
-1. Скачайте репозиторий: git clone https://github.com/vasil-zvere/Vasu.git
+1. Скачайте репозиторий: git clone https://github.com/ggzazza/sitemusic.git
 2. Создайте виртуальную среду python -m venv env
 3. Активируйте env/Scripts/activate
 4. Установите зависимости: pip install django pillow
